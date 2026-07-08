@@ -1,0 +1,6 @@
+{
+  "name": "US Tax Filing & Compliance Assistant",
+  "description": "An interactive full-stack US tax preparation app with an AI chatbot, OCR-powered receipt tracking, IRS tax code lookup, and direct e-filing simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
